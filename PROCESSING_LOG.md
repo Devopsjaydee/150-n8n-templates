@@ -31,3 +31,16 @@ Batch 2 begins with `1053-git-backup-of-workflows-and-credentials`.
   - `1110-add-articles-to-a-notion-list-by-accessing-a-discord-slash-command`
 
 Next batch begins with `1111-create-transcription-jobs-using-aws-transcribe`.
+
+## Batch 3
+
+- Status: complete
+- Workflows: 15 of 252
+- Categories: Document Processing (1), Data Integration (1), Automation (1),
+  Communication (1), API & Webhooks (1)
+- Added:
+  - `1111-create-transcription-jobs-using-aws-transcribe`
+  - `1114-create-update-and-get-a-task-in-microsoft-to-do`
+  - `1115-manage-changes-using-the-git-node`
+  - `1130-add-a-check-condition-for-a-loop-in-n8n`
+  - `1132-trigger-a-build-in-travis-ci-when-code-changes-are-push-to-a-github-repo`
